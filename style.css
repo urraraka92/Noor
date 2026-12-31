@@ -1,0 +1,30 @@
+:root{--ciel:#0c0524;--carte:#1d1145;--txt:#f6f1ff;--doux:#c8b8ee;--or:#ffd98a;--line:#4a3590;color-scheme:dark;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--ciel);color:var(--txt);font:17px/1.6 "Nunito Sans",system-ui,sans-serif}
+h1,h2,.marque,li span,li b{font-family:"Reem Kufi",sans-serif;font-weight:500}h2{font-size:32px;color:var(--or);margin:0 0 16px}
+nav{position:sticky;top:env(safe-area-inset-top,0);z-index:3;background:#0c0524ee;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;padding:12px}
+nav a{color:var(--doux);text-decoration:none}.marque{color:var(--or);font-size:22px}
+.hero{position:relative;overflow:hidden;text-align:center;background:linear-gradient(#0c0524,#35176e 65%,#8a4fc2);padding-top:32px}
+#etoiles i{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff}
+.hero>*:not(#etoiles){position:relative}
+.ar{font:700 38px Amiri,serif;color:var(--or);margin:0}
+#horloge{font:600 clamp(70px,17vw,130px)/1.15 "Reem Kufi",sans-serif;font-variant-numeric:tabular-nums}
+.hero h1{margin:10px 0 0;font-size:28px}#compte{font-size:38px;color:var(--or);font-variant-numeric:tabular-nums}
+.mosquee{display:block;width:100%;max-width:900px;margin:-10px auto -1px}
+ul{list-style:none;max-width:760px;margin:24px auto;padding:0 16px;display:grid;gap:12px}
+li{display:flex;align-items:center;gap:14px;background:var(--carte);border:2px solid var(--line);border-radius:20px;padding:10px 16px 10px 10px}
+li svg{width:76px;height:76px;flex:none;border-radius:14px}li span{font-size:24px;display:block}li small{color:var(--doux)}li b{margin-left:auto;font-size:34px}
+li.on{border-color:var(--or);box-shadow:0 0 28px #ffd98a66}
+section{max-width:760px;margin:auto;padding:40px 16px;text-align:center;scroll-margin-top:60px}
+.duo{display:flex;gap:12px;max-width:760px;margin:auto;padding:0 16px;text-align:center}.duo p{flex:1;background:var(--carte);border-radius:20px;padding:12px;margin:0}
+button,select,input{font:inherit;color:var(--txt);background:var(--carte);border:1px solid var(--line);border-radius:99px;padding:11px 20px}
+button{cursor:pointer;margin:6px}#activer{background:var(--or);color:var(--ciel);font-weight:700}
+label{display:block;text-align:left;margin:10px 0}label select,label input{display:block;width:100%}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;background:var(--carte);font-variant-numeric:tabular-nums}td,th{padding:10px;border-bottom:1px solid var(--line)}
+.rond{width:230px;height:230px;border-radius:50%;margin:16px auto;border:8px double var(--or);background:var(--carte);position:relative;display:grid;place-items:center}
+#aiguille{position:absolute;inset:0;font-size:52px;color:var(--or);padding-top:8px}#grain{font-size:72px;padding:0}
+footer{text-align:center;padding:32px 16px;color:var(--doux);border-top:1px solid var(--line)}
+:focus-visible{outline:3px solid var(--or)}
+#qibla,#tasbih,#reglages,.duo p+p{display:none}
+#ls details{background:var(--carte);border:1px solid var(--line);border-radius:16px;margin:8px 0;text-align:left}#ls summary{cursor:pointer;padding:12px 18px}#ls details div{padding:0 18px 12px}#ls a{color:var(--or)}#ls .a{font:700 28px/2 Amiri,serif;text-align:right}
+#ld details{background:var(--carte);border:1px solid var(--line);border-radius:16px;margin:10px 0;text-align:left}#ld summary{cursor:pointer;padding:14px 18px;color:var(--or);font-weight:700}#ld details div{padding:0 18px 14px}#ld .a{font:700 28px/2 Amiri,serif;text-align:right}#ld small{color:var(--doux)}
