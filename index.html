@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Horaires de prière</title>
+<meta name="claude:search" content="Horaires des cinq prières musulmanes pour des villes de France, avec compte à rebours et alerte sonore « Allahou Akbar ». Design violet en forme de mihrab.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Reem+Kufi:wght@500;600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><span class="marque">Noor, les horaires</span><a href="#horaires">Aujourd’hui</a><a href="#semaine">Semaine</a><a href="#douas">Douas</a><a href="#sourates">Sourates</a></nav>
+<main>
+<header class="hero" id="horaires"><div id="etoiles"></div><p class="ar" lang="ar" dir="rtl">السلام عليكم</p><p>Bienvenue, chers frères et sœurs</p>
+<div id="horloge"></div><div id="date"></div><div id="hijri"></div><h1 id="prochaine"></h1><div id="compte"></div><svg class="mosquee" viewBox="0 0 900 320" role="img" aria-label="Mosquée sous un croissant de lune"><path fill="#ffd98a" d="M735 20a42 42 0 1 0 40 66 34 34 0 0 1-40-66Z"/><g fill="#0c0524"><path d="M136 320V90h28v230ZM128 90h44v12h-44ZM140 90V58h20v32Z"/><path d="M138 58C133.8 46 147.6 44.8 150 37.6C152.4 44.8 166.2 46 162 58Z"/><path d="M736 320V90h28v230ZM728 90h44v12h-44ZM740 90V58h20v32Z"/><path d="M738 58C733.8 46 747.6 44.8 750 37.6C752.4 44.8 766.2 46 762 58Z"/><path d="M340 200C301.5 90 428.0 78.99999999999999 450 13.0C472.0 78.99999999999999 598.5 90 560 200Z"/><path d="M235 240C215.75 185 279.0 179.5 290 146.5C301.0 179.5 364.25 185 345 240Z"/><path d="M555 240C535.75 185 599.0 179.5 610 146.5C621.0 179.5 684.25 185 665 240Z"/><path d="M220 320V240h120v-40h220v40h120v80ZM0 320v-30h900v30Z"/></g><g fill="#ffd98a"><path d="M250 310v-35q14-28 28 0v35Z"/><path d="M310 310v-35q14-28 28 0v35Z"/><path d="M370 310v-35q14-28 28 0v35Z"/><path d="M502 310v-35q14-28 28 0v35Z"/><path d="M562 310v-35q14-28 28 0v35Z"/><path d="M622 310v-35q14-28 28 0v35Z"/><path d="M420 320v-65q30-55 60 0v65Z"/></g></svg></header>
+<ul id="liste"></ul>
+<div class="duo"><p>Lever du soleil<br><b id="lever"></b></p><p>Joumou’a<br><b id="jumua"></b></p></div>
+<section><button id="activer">Activer la sonnerie</button>
+<button id="test">Écouter la sonnerie</button>
+<p id="etat" role="status">La sonnerie est désactivée. Elle ne sonne que si cette page reste ouverte.</p>
+</section>
+<section id="semaine"><h2>Les 7 prochains jours</h2><div class="scroll"><table id="table"></table></div></section>
+<section id="douas"><h2>Douas</h2><p>Touchez un thème pour lire la doua.</p><div id="ld"></div></section>
+<section id="sourates"><h2>Sourates</h2><p>Les 114 sourates. Touchez un nom pour la lire.</p><div id="ls"></div></section>
+<section id="qibla"><h2>Qibla</h2><div class="rond"><span>N en haut</span><div id="aiguille">▲</div></div><p id="angleq"></p></section>
+<section id="tasbih"><h2>Tasbih</h2><p id="dhikr"></p><button class="rond" id="grain">0</button><button id="zero">Remettre à zéro</button></section>
+<section id="reglages"><h2>Réglages</h2><label for="ville">Ville</label><select id="ville"></select>
+<label for="angle">Méthode de calcul (angle de Fajr et Icha)</label>
+<select id="angle"><option value="12">12° (souvent utilisée en France)</option><option value="15">15°</option><option value="18">18° (Ligue islamique mondiale)</option></select>
+<label for="fichier">Votre fichier d’adhan (MP3), pour une vraie voix de muezzin</label>
+<input type="file" id="fichier" accept="audio/*">
+<p>Les horaires sont calculés et peuvent différer de quelques minutes de ceux de votre mosquée.</p>
+<label for="hj">Heure de la Joumou’a de votre mosquée</label><input type="time" id="hj">
+<p>Minutes entre l’adhan et l’iqama</p><div id="iqamas"></div>
+</section>
+</main>
+<footer>Qu’Allah accepte vos prières.<br>Horaires calculés, à comparer avec ceux de votre mosquée.</footer>
+<script src="script.js"></script>
+</body>
+</html>
